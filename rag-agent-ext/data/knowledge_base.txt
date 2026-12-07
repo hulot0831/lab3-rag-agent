@@ -1,0 +1,31 @@
+# 延伸实验知识库（节选）
+# 来源：乐鑫 ESP-IDF 中文文档、llama.cpp 官方仓库、Chroma 官方文档、ModelScope Qwen3.5-2B 模型卡（详见 crawl/manifest.json）
+# 说明：为适配 llama-server 的 4096 上下文窗口，按实验三主实验同一批爬取资料整理为 7 节，用于 LLM Wiki 与 GraphRAG 对比。
+
+一、ESP32-S3 芯片概述
+
+ESP32-S3 SoC 芯片支持以下功能：2.4 GHz Wi-Fi、低功耗蓝牙、高性能 Xtensa® 32 位 LX7 双核处理器、运行 RISC-V 或 FSM 内核的超低功耗协处理器、多种外设、内置安全硬件、USB OTG 接口、USB 串口/JTAG 控制器。ESP32-S3 采用 40 nm 工艺制成，具有较佳的功耗性能、射频性能、安全性和可靠性。乐鑫提供的软件开发环境 ESP-IDF 用于开发物联网应用，可满足 Wi-Fi、蓝牙、低功耗等需求。
+
+二、ESP32-S3-DevKitC-1 开发板
+
+ESP32-S3-DevKitC-1 是一款入门级开发板，搭载 Wi-Fi + Bluetooth® LE 模组 ESP32-S3-WROOM-1、ESP32-S3-WROOM-1U 或 ESP32-S3-WROOM-2。板上模组的大部分管脚均已引出至开发板两侧排针，开发者可根据实际需求，通过跳线连接多种外围设备，也可将开发板插在面包板上使用。
+
+三、ESP-IDF 构建系统
+
+一个 ESP-IDF 项目可以看作是多个不同组件的集合。组件是构建系统的基本单元，通常包含源文件、CMakeLists.txt 和 Kconfig 文件。构建系统使用 CMake 和 Ninja，idf.py 是面向用户的命令行前端，负责调用 CMake 与 Ninja 完成配置、构建、烧录和监视。build 目录用于存放构建产物；项目配置保存在项目根目录的 sdkconfig 文件中；组件依赖通过 CMakeLists.txt 中的 REQUIRES 与 PRIV_REQUIRES 声明。
+
+四、llama.cpp 项目
+
+llama.cpp 是一个用纯 C/C++ 实现的 LLM 推理框架，支持 GGUF 量化格式，可在 CPU 与 GPU 上运行。项目提供 llama-cli、llama-server 等工具。llama-server 是轻量 HTTP 服务，提供 /completion、/v1/chat/completions 等接口，可作为 OpenAI 兼容的本地推理服务。
+
+五、llama-server 常用启动参数
+
+llama-server 常用启动参数包括：-m 指定 GGUF 模型路径；-c 设置上下文窗口大小；--host 设置监听地址；--port 设置监听端口；-ngl 设置卸载到 GPU 的模型层数；-t 设置 CPU 线程数；--jinja 启用 Jinja 对话模板；--reasoning off 关闭思考模式；--api-key 设置接口密钥；--log-file 指定日志文件。示例：llama-server -m model.gguf -c 4096 --host 127.0.0.1 --port 8080 --jinja --reasoning off。
+
+六、Chroma 向量数据库
+
+Chroma 是开源的 AI 数据基础设施，用于存储嵌入向量与元数据，并支持稠密、稀疏和混合检索、元数据过滤与全文检索。使用 PersistentClient 可以将数据持久化到本地目录；通过 create_collection 或 get_or_create_collection 创建集合；collection.add 写入文档、嵌入与元数据；collection.query 按语义相似度检索 top_k 个片段。
+
+七、Qwen3.5-2B 模型
+
+Qwen3.5-2B 是 20 亿参数的大语言模型，共 24 层，隐藏维度 2048，前馈网络中间维度 6144，原生支持 262,144 个 token 的上下文长度，支持 201 种语言和方言。模型支持思考（thinking）模式，通过 API 参数 enable_thinking 控制。许可证为 Apache 2.0。

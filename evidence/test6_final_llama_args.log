@@ -1,0 +1,30 @@
+
+[检索] 命中 3 个片段，耗时 261 ms
+  [1] 来源=llama_server.txt 块#0 距离=1.2634 | # LLaMA.cpp HTTP Server llama-server 是 llama.cpp 自带的轻量 HTTP 服务，提供 /completion、/v1/chat/completions 等接口。 ## 常用启动参数速查  - `...
+  [2] 来源=llama_cpp_readme.txt 块#5 距离=1.2823 | ) / [llama-server REST API](https://github.com/ggml-org/llama.cpp/issues/9291)  ## Description  The main goal of `llama....
+  [3] 来源=llama_server.txt 块#1 距离=1.2883 | `：关闭模型的思考（推理）模式。 - `--api-key KEY`：设置接口访问密钥。 - `--log-file FNAME`：把服务日志写入指定文件。  例如：`llama-server -m model.gguf -c 4096 -...
+
+[回答]
+根据提供的检索上下文，llama.cpp 的常用启动参数如下：
+
+### 常用启动参数速查
+
+- `-m, --model FNAME`：指定要加载的 GGUF 模型文件路径。
+- `-c, --ctx-size N`：设置上下文窗口大小，例如 4096。
+- `--host HOST`：服务监听地址，默认 127.0.0.1。
+- `--port PORT`：服务监听端口，默认 9931。
+- `-ngl, --n-gpu-layers N`：卸载到 GPU 的模型层数，可用 99 表示尽量全部卸载。
+- `-t, --threads N`：生成阶段使用的 CPU 线程数。
+- `--jinja`：启用 Jinja 对话模板。
+- `--reasoning off`：关闭模型的思考（推理）模式。
+- `--api-key KEY`：设置接口访问密钥。
+- `--log-file FNAME`：把服务日志写入指定文件。
+
+### 示例命令
+```bash
+llama-server -m model.gguf -c 4096 --host 127.0.0.1 --port 8080 --jinja --reasoning off
+```
+
+来源：llama_server.txt
+
+[耗时] 检索 261 ms + 生成 33.4 s

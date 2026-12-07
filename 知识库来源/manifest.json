@@ -1,0 +1,54 @@
+{
+  "crawled_at": "2026-12-01T16:42:58",
+  "docs": [
+    {
+      "file": "esp32s3_getstarted.txt",
+      "url": "https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32s3/get-started/index.html",
+      "chars": 2369,
+      "sha256_16": "fa9d3f1134d5e48d",
+      "crawled_at": "2026-12-01T16:42:59"
+    },
+    {
+      "file": "esp32s3_devkitc.txt",
+      "url": "https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32s3/hw-reference/esp32s3/user-guide-devkitc-1.html",
+      "chars": 491,
+      "sha256_16": "e9bf692ad9e58a87",
+      "crawled_at": "2026-12-01T16:42:59"
+    },
+    {
+      "file": "esp_idf_build.txt",
+      "url": "https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32s3/api-guides/build-system.html",
+      "chars": 4371,
+      "sha256_16": "7dd6aa4de0e48404",
+      "crawled_at": "2026-12-01T16:43:00"
+    },
+    {
+      "file": "llama_cpp_readme.txt",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "chars": 4118,
+      "sha256_16": "7a35b30cc4ce6591",
+      "crawled_at": "2026-12-01T16:43:00"
+    },
+    {
+      "file": "llama_server.txt",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+      "chars": 7382,
+      "sha256_16": "f689f32a8f170e7d",
+      "crawled_at": "2026-12-01T16:43:00"
+    },
+    {
+      "file": "chroma_docs.txt",
+      "url": "https://docs.trychroma.com/docs/overview/introduction",
+      "chars": 8179,
+      "sha256_16": "0551da8847bc49d2",
+      "crawled_at": "2026-12-01T16:43:00"
+    },
+    {
+      "file": "qwen35_2b_modelcard.txt",
+      "url": "https://modelscope.cn/models/unsloth/Qwen3.5-2B-GGUF",
+      "chars": 2617,
+      "sha256_16": "fb858d86abb24e92",
+      "crawled_at": "2026-12-01T16:43:00"
+    }
+  ]
+}

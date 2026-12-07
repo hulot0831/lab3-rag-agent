@@ -1,0 +1,12 @@
+
+[检索] 命中 3 个片段，耗时 237 ms
+  [1] 来源=esp_idf_build.txt 块#5 距离=1.1203 | 一种编译器缓存工具，通过缓存先前的编译结果来加速重新编译。启用后，当使用相同的源代码和编译器标志重复编译时，CCache 会直接返回缓存结果，而无需重新编译。 关于如何启用或禁用 CCache，请参见 全局选项 章节。 esp-idf-co...
+  [2] 来源=esp32s3_devkitc.txt 块#0 距离=1.1561 | # ESP32-S3-DevKitC-1  ESP32-S3-DevKitC-1 是一款入门级开发板，搭载 Wi-Fi + Bluetooth® LE 模组 ESP32-S3-WROOM-1、ESP32-S3-WROOM-1U 或 ESP...
+  [3] 来源=esp_idf_build.txt 块#6 距离=1.2116 | sp-idf-configdep （若启用） - 处理依赖文件并优化由 sdkconfig.h 变更引起的重建 - ccache （若启用） - 缓存编译结果 链中的每个工具都会封装下一个工具，最终调用实际的编译器。这样可以叠加多个工具的优...
+
+[回答]
+抱歉，知识库中未找到该问题的相关答案。
+
+来源：esp_idf_build.txt
+
+[耗时] 检索 237 ms + 生成 5.1 s

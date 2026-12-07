@@ -1,0 +1,11 @@
+[文档] 共加载 7 个文件: ['chroma_docs.txt', 'esp32s3_devkitc.txt', 'esp32s3_getstarted.txt', 'esp_idf_build.txt', 'llama_cpp_readme.txt', 'llama_server.txt', 'qwen35_2b_modelcard.txt']
+[入库] 已删除旧向量库集合，重新构建
+[分块] chroma_docs.txt: 8026 字符 -> 21 块
+[分块] esp32s3_devkitc.txt: 277 字符 -> 1 块
+[分块] esp32s3_getstarted.txt: 2173 字符 -> 6 块
+[分块] esp_idf_build.txt: 4176 字符 -> 11 块
+[分块] llama_cpp_readme.txt: 3970 字符 -> 10 块
+[分块] llama_server.txt: 7197 字符 -> 20 块
+[分块] qwen35_2b_modelcard.txt: 2449 字符 -> 7 块
+[入库] 共 76 个文本块已写入向量库 -> /Users/hulot/Documents/ChatGPT/AIOT/lab3/rag-agent/chroma_db
+[完成] 构建耗时 5.4s

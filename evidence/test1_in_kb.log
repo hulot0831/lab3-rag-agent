@@ -1,0 +1,21 @@
+
+[检索] 命中 3 个片段，耗时 244 ms
+  [1] 来源=esp32s3_getstarted.txt 块#0 距离=0.5320 | # 快速入门  本文档旨在指导用户搭建 ESP32-S3 硬件开发的软件环境，通过一个简单的示例展示如何使用 ESP-IDF (Espressif IoT Development Framework) 配置菜单，并编译、下载固件至 ESP...
+  [2] 来源=esp32s3_getstarted.txt 块#2 距离=0.5749 | - ESP32-S3-USB-OTG - ESP32-S3-LCD-EV-Board - ESP-VoCat - ESP-DualKey  ### 软件：  如需在 ESP32-S3 上使用 ESP-IDF，请安装以下软件： - 设置 工...
+  [3] 来源=esp32s3_devkitc.txt 块#0 距离=0.6809 | # ESP32-S3-DevKitC-1  ESP32-S3-DevKitC-1 是一款入门级开发板，搭载 Wi-Fi + Bluetooth® LE 模组 ESP32-S3-WROOM-1、ESP32-S3-WROOM-1U 或 ESP...
+
+[回答]
+根据提供的检索上下文，ESP32-S3 芯片支持以下功能：
+
+- 2.4 GHz Wi-Fi
+- 低功耗蓝牙
+- 高性能 Xtensa® 32 位 LX7 双核处理器
+- 运行 RISC-V 或 FSM 内核的超低功耗协处理器
+- 多种外设
+- 内置安全硬件
+- USB OTG 接口
+- USB 串口/JTAG 控制器
+
+来源：esp32s3_getstarted.txt
+
+[耗时] 检索 244 ms + 生成 12.4 s

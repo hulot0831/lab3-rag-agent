@@ -1,0 +1,3 @@
+[分块] qwen35_2b_modelcard.txt: 2449 字符 -> 12 块
+[入库] 共 150 个文本块已写入向量库 -> /Users/hulot/Documents/ChatGPT/AIOT/lab3/rag-agent/chroma_db
+[完成] 构建耗时 17.9s

@@ -1,0 +1,14 @@
+# 文档：esp32s3_devkitc
+# 来源：https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32s3/hw-reference/esp32s3/user-guide-devkitc-1.html
+# 抓取时间：2026-12-01 16:42:59
+# 说明：乐鑫官方开发板用户指南，介绍 ESP32-S3-DevKitC-1 板载模组与接口
+
+# ESP32-S3-DevKitC-1 
+ESP32-S3-DevKitC-1 是一款入门级开发板，搭载 Wi-Fi + Bluetooth® LE 模组 ESP32-S3-WROOM-1、ESP32-S3-WROOM-1U 或 ESP32-S3-WROOM-2。
+板上模组的大部分管脚均已引出至开发板两侧排针，开发人员可根据实际需求，轻松通过跳线连接多种外围设备，也可将开发板插在面包板上使用。
+- 用户指南 入门指南 硬件参考 硬件版本 相关文档 免责声明和版权公告
+- 入门指南
+- 硬件参考
+- 硬件版本
+- 相关文档
+- 免责声明和版权公告

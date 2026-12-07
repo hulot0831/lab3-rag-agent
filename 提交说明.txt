@@ -1,0 +1,15 @@
+Lab3 提交材料清单
+1. 实验报告（已填写）.docx：基础实验 + 延伸实验，含 8 张图、11 张表。
+2. rag-agent/：基础实验完整目录（main.py、requirements.txt、prompts/、data/、chroma_db/）。
+3. rag-agent-ext/：延伸实验完整目录（main_ext.py、prompts/、data/、graph/graph.json、results/comparison.md）。
+4. 截图/：关键测试截图（构建、库内问答含检索片段、库外拒答）与三方案同题对比截图；架构图、数据流图、知识图谱已嵌入报告。
+5. 实测汇总表.xlsx：功能测试、参数对比、三方案耗时、图检索验证、三元组与实体抽查。
+6. 知识库来源/：爬虫脚本与抓取清单（来源 URL、抓取时间、字符数、SHA-256）。
+7. evidence/：关键测试与延伸实验的原始终端输出（不含模型启动日志）；报告正文引用的路径均对应当前目录中的实际文件。
+
+复现步骤：
+  cd rag-agent && python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt
+  bash ../scripts/start-rag-server.sh   # llama-server + Qwen3.5-2B-Q4_K_M，端口 8080
+  ./.venv/bin/python main.py build
+  ./.venv/bin/python main.py query "ESP32-S3 支持哪些功能？"
+  cd ../rag-agent-ext && ../.venv/bin/python main_ext.py compare
